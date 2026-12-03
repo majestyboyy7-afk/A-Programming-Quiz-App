@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f6fa">
+  <title>Quick Quiz | Test Your Knowledge</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Quick Quiz home">
+        <span class="brand-mark" aria-hidden="true">Q</span>
+        <span>quick<span class="brand-accent">quiz</span></span>
+      </a>
+      <span class="header-note">If You Fail My Quiz No Food For You.</span>
+    </header>
+
+    <section class="quiz-panel" aria-labelledby="quiz-title">
+      <div class="panel-topline">
+        <span class="eyebrow"><span class="status-dot" aria-hidden="true"></span> YOUR MOMENT TO SHINE</span>
+        <span class="quiz-length">5 questions <span aria-hidden="true">·</span> about 2 min</span>
+      </div>
+
+      <div id="quiz-screen">
+        <div class="quiz-heading">
+          <div>
+            <h1 id="quiz-title">The Basic<br class="mobile-break"> Programming Quiz</h1>
+            <p class="intro">Five quick questions to put your knowledge to the test.</p>
+          </div>
+          <div class="trophy" aria-hidden="true">✦</div>
+        </div>
+
+        <div class="progress-section">
+          <div class="progress-copy">
+            <span id="question-count">Question 1 of 5</span>
+            <span id="progress-percent">20% complete</span>
+          </div>
+          <div
+            class="progress-track"
+            role="progressbar"
+            aria-label="Quiz progress"
+            aria-valuemin="0"
+            aria-valuemax="5"
+            aria-valuenow="1"
+            id="progress-track"
+          >
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="question-area">
+          <p class="question-kicker" id="question-kicker">QUESTION 01</p>
+          <h2 id="question-text"></h2>
+          <p class="answer-hint">Choose one answer</p>
+          <div class="answer-list" id="answer-list" role="group" aria-label="Answer choices"></div>
+          <p class="answer-feedback" id="answer-feedback" aria-live="polite"></p>
+        </div>
+
+        <div class="quiz-footer">
+          <span class="footer-note"><span aria-hidden="true">↗</span> Trust your first instinct</span>
+          <button class="primary-button" id="next-button" type="button" disabled>
+            Next question <span class="button-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="results-screen" id="results-screen" hidden aria-live="polite">
+        <div class="result-icon" id="result-icon" aria-hidden="true">✦</div>
+        <p class="question-kicker">QUIZ COMPLETE</p>
+        <h2 id="result-title">Nicely done!</h2>
+        <p class="result-message" id="result-message"></p>
+        <div class="score-card">
+          <div class="score-main">
+            <span class="score-label">YOUR SCORE</span>
+            <strong id="score-percent">0%</strong>
+          </div>
+          <div class="score-divider"></div>
+          <div class="score-detail">
+            <span><span class="score-dot correct-dot" aria-hidden="true"></span> Correct</span>
+            <strong id="correct-count">0</strong>
+          </div>
+          <div class="score-detail">
+            <span><span class="score-dot incorrect-dot" aria-hidden="true"></span> Incorrect</span>
+            <strong id="incorrect-count">0</strong>
+          </div>
+        </div>
+        <button class="primary-button restart-button" id="restart-button" type="button">
+          <span aria-hidden="true">↻</span> Try again
+        </button>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Made for curious minds</span>
+      <span class="footer-sparkle" aria-hidden="true">✳</span>
+      <span>Take your time, enjoy the ride</span>
+    </footer>
+  </main>
+</body>
+</html>
